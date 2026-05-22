@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.parkinglot'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation "org.apache.poi:poi:5.2.5"
+    implementation "org.apache.poi:poi-ooxml:5.2.5"
+    testImplementation platform('org.junit:junit-bom:5.10.0')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
+}
